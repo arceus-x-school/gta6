@@ -1,0 +1,431 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Love Is Love | LGBTQ+ Community</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --background: #f7f7f5;
+    --surface: #ffffff;
+    --text: #202020;
+    --muted: #626262;
+    --red: #e94b54;
+    --orange: #ed873d;
+    --yellow: #e8bd43;
+    --green: #459c72;
+    --blue: #4788c7;
+    --purple: #8664ad;
+}
+
+body {
+    background: var(--background);
+    color: var(--text);
+    font-family: Arial, sans-serif;
+    line-height: 1.7;
+}
+
+header {
+    background: white;
+    padding: 18px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #e5e5e5;
+}
+
+.logo {
+    font-size: 23px;
+    font-weight: bold;
+}
+
+.logo span {
+    color: var(--red);
+}
+
+nav {
+    display: flex;
+    gap: 25px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #333;
+    font-size: 15px;
+}
+
+nav a:hover {
+    color: var(--red);
+}
+
+.hero {
+    padding: 100px 10%;
+    text-align: center;
+    background: white;
+    border-bottom: 1px solid #e5e5e5;
+}
+
+.rainbow {
+    display: flex;
+    width: 180px;
+    height: 8px;
+    margin: 0 auto 30px;
+    border-radius: 5px;
+    overflow: hidden;
+}
+
+.rainbow div {
+    flex: 1;
+}
+
+.r1 { background: var(--red); }
+.r2 { background: var(--orange); }
+.r3 { background: var(--yellow); }
+.r4 { background: var(--green); }
+.r5 { background: var(--blue); }
+.r6 { background: var(--purple); }
+
+.hero h1 {
+    font-size: clamp(38px, 7vw, 65px);
+    line-height: 1.15;
+    margin-bottom: 20px;
+}
+
+.hero h1 span {
+    color: var(--red);
+}
+
+.hero p {
+    max-width: 650px;
+    margin: auto;
+    color: var(--muted);
+    font-size: 18px;
+}
+
+.button {
+    display: inline-block;
+    margin-top: 30px;
+    padding: 13px 27px;
+    background: #202020;
+    color: white;
+    text-decoration: none;
+    border-radius: 4px;
+}
+
+.button:hover {
+    background: #444;
+}
+
+section {
+    padding: 75px 10%;
+}
+
+.section-title {
+    font-size: 34px;
+    margin-bottom: 15px;
+}
+
+.section-description {
+    color: var(--muted);
+    max-width: 650px;
+    margin-bottom: 35px;
+}
+
+.about {
+    max-width: 850px;
+}
+
+.about p {
+    color: var(--muted);
+    margin-bottom: 18px;
+}
+
+.values {
+    background: #ededeb;
+}
+
+.value-list {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+.value {
+    background: white;
+    padding: 27px;
+    border-radius: 5px;
+    border-top: 4px solid var(--green);
+}
+
+.value:nth-child(2) {
+    border-color: var(--red);
+}
+
+.value:nth-child(3) {
+    border-color: var(--blue);
+}
+
+.value:nth-child(4) {
+    border-color: var(--purple);
+}
+
+.value h3 {
+    margin-bottom: 8px;
+}
+
+.value p {
+    color: var(--muted);
+}
+
+.identities {
+    background: white;
+}
+
+.identity {
+    padding: 20px 0;
+    border-bottom: 1px solid #ddd;
+}
+
+.identity h3 {
+    margin-bottom: 5px;
+}
+
+.identity p {
+    color: var(--muted);
+}
+
+.message {
+    background: #202020;
+    color: white;
+    text-align: center;
+}
+
+.message h2 {
+    font-size: 38px;
+    margin-bottom: 15px;
+}
+
+.message p {
+    max-width: 650px;
+    margin: auto;
+    color: #cccccc;
+}
+
+footer {
+    background: white;
+    padding: 30px 10%;
+    text-align: center;
+    color: var(--muted);
+    border-top: 1px solid #ddd;
+}
+
+@media (max-width: 650px) {
+    header {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .hero {
+        padding: 75px 7%;
+    }
+
+    section {
+        padding: 55px 7%;
+    }
+
+    .value-list {
+        grid-template-columns: 1fr;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">Love <span>Is Love</span></div>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#values">Our Values</a>
+        <a href="#identities">Identities</a>
+    </nav>
+</header>
+
+<main>
+
+<div class="hero" id="home">
+
+    <div class="rainbow">
+        <div class="r1"></div>
+        <div class="r2"></div>
+        <div class="r3"></div>
+        <div class="r4"></div>
+        <div class="r5"></div>
+        <div class="r6"></div>
+    </div>
+
+    <h1>Be proud of<br><span>who you are.</span></h1>
+
+    <p>
+        A world where everyone deserves to love,
+        exist, express themselves, and be accepted
+        exactly as they are.
+    </p>
+
+    <a href="#about" class="button">Discover our community</a>
+
+</div>
+
+<section id="about">
+    <div class="about">
+        <h2 class="section-title">What does it mean to be gay?</h2>
+
+        <p>
+            Being gay generally means experiencing romantic,
+            emotional, or sexual attraction towards people of
+            the same gender.
+        </p>
+
+        <p>
+            Gay people come from every country, culture,
+            background, and walk of life. There is no single
+            way to look, act, dress, or identify as gay.
+        </p>
+
+        <p>
+            Being gay is a natural part of human diversity.
+            Everyone deserves dignity, respect, and the
+            freedom to be themselves.
+        </p>
+    </div>
+</section>
+
+<section class="values" id="values">
+
+    <h2 class="section-title">What we believe in</h2>
+
+    <p class="section-description">
+        A community built around acceptance, understanding,
+        and the freedom to be yourself.
+    </p>
+
+    <div class="value-list">
+
+        <div class="value">
+            <h3>Equality</h3>
+            <p>
+                Everyone deserves equal rights,
+                opportunities, and treatment.
+            </p>
+        </div>
+
+        <div class="value">
+            <h3>Love</h3>
+            <p>
+                Love is meaningful regardless of
+                someone's gender or identity.
+            </p>
+        </div>
+
+        <div class="value">
+            <h3>Acceptance</h3>
+            <p>
+                People should be accepted without
+                having to hide who they are.
+            </p>
+        </div>
+
+        <div class="value">
+            <h3>Freedom</h3>
+            <p>
+                Everyone deserves the freedom to
+                express their identity safely.
+            </p>
+        </div>
+
+    </div>
+</section>
+
+<section class="identities" id="identities">
+
+    <h2 class="section-title">Understanding LGBTQ+</h2>
+
+    <p class="section-description">
+        LGBTQ+ represents a diverse community of identities.
+        Here are some of the terms you might encounter.
+    </p>
+
+    <div class="identity">
+        <h3>Lesbian</h3>
+        <p>Women who experience attraction towards women.</p>
+    </div>
+
+    <div class="identity">
+        <h3>Gay</h3>
+        <p>People who experience attraction towards people of the same gender.</p>
+    </div>
+
+    <div class="identity">
+        <h3>Bisexual</h3>
+        <p>People who can experience attraction to more than one gender.</p>
+    </div>
+
+    <div class="identity">
+        <h3>Transgender</h3>
+        <p>People whose gender identity differs from the sex they were assigned at birth.</p>
+    </div>
+
+    <div class="identity">
+        <h3>Queer</h3>
+        <p>An umbrella term some people use for identities outside traditional sexual or gender categories.</p>
+    </div>
+
+    <div class="identity">
+        <h3>Asexual</h3>
+        <p>People who experience little or no sexual attraction.</p>
+    </div>
+
+    <div class="identity">
+        <h3>+</h3>
+        <p>Includes many other identities and experiences within the wider community.</p>
+    </div>
+
+</section>
+
+<section class="message">
+
+    <h2>You belong here.</h2>
+
+    <p>
+        You don't need to change yourself to deserve
+        kindness. You don't need permission to exist.
+        Your identity is valid, your feelings matter,
+        and you deserve to be loved.
+    </p>
+
+</section>
+
+</main>
+
+<footer>
+    <p>Love Is Love | Celebrating diversity and equality.</p>
+    <p>Made with pride and acceptance.</p>
+</footer>
+
+</body>
+</html>
